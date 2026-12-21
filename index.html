@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RonBot 2.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <header>
+      <h1>RonBot</h1>
+      <p>Your AI Companion</p>
+    </header>
+
+    <section class="robot-area">
+      <div class="robot" id="robot">
+        <div class="antenna"></div>
+
+        <div class="head">
+          <div class="eyes">
+            <span class="eye"></span>
+            <span class="eye"></span>
+          </div>
+          <div class="mouth"></div>
+        </div>
+
+        <div class="body">
+          <div class="core"></div>
+        </div>
+
+        <div class="arms">
+          <div class="arm left"></div>
+          <div class="arm right"></div>
+        </div>
+
+        <div class="legs">
+          <div class="leg"></div>
+          <div class="leg"></div>
+        </div>
+      </div>
+
+      <p id="status">Hi there! I'm RonBot.</p>
+    </section>
+
+    <section class="controls">
+      <button onclick="greet()">Say Hello</button>
+      <button onclick="dance()">Dance</button>
+      <button onclick="rest()">Rest</button>
+    </section>
+
+    <footer>
+      <p>RonBot 2.0 · A new companion begins</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
